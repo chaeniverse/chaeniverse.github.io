@@ -5,42 +5,26 @@ experience:
     what: "LLM Prompt Engineer (side project)"
     where: "K-Pop Virtual Idol App Project, Seoul"
     detail: >-
-      Built automated pipelines for large-scale grid experiments comparing
-      prompt variants to generate character-consistent images. Implemented
-      OPT2I iterative prompt refinement with DSG-based evaluation for
-      pose-specific image generation, and validated MBTI persona priming in
-      chatbots using personality tests and LLM-as-judge assessments.
+      Built automated prompt-experiment and OPT2I refinement pipelines for
+      character-consistent image generation; validated MBTI persona priming in chatbots.
   - when: "Feb 2024 – present"
     what: "Researcher"
     where: "Division of Data Science, The Catholic University of Korea (Advisor: Prof. Suein Choi)"
     detail: >-
-      Study multiple myeloma survival, ovarian cancer risk prediction,
-      long-term opioid use, and lymphoma prognosis. Develop risk scores and
-      prediction models using nationwide claims and multicenter data, applying
-      Cox proportional hazards, competing-risk models, and CatBoost.
-      Co-authored three publications in <em>Blood Cancer Journal</em>,
-      <em>Cancer Research and Treatment</em>, and <em>ESMO</em> (2025); one
-      under major revision and one co-first-author manuscript submitted.
+      Develop risk scores and prediction models from nationwide claims and multicenter data
+      (Cox PH, competing risks, CatBoost) for multiple myeloma, ovarian cancer, and lymphoma.
   - when: "Feb 2023 – Dec 2023"
     what: "Researcher"
     where: "Biostatistics Center, Inha University Hospital (Advisor: Prof. Young Ju Suh)"
     detail: >-
-      Conducted 23 statistical analyses for clinical departments using
-      generalized estimating equations, mixed models, survival analysis, and
-      structural equation modeling. Co-authored two papers in <em>Clinical and
-      Molecular Hepatology</em> and <em>Signa Vitae</em> (2024), including a
-      meta-analysis. Taught R courses for hospital researchers, from basic
-      syntax through publication-quality visualization.
+      Conducted 23 statistical analyses for clinical departments (GEE, mixed models, survival
+      analysis, SEM) and taught R courses for hospital researchers.
   - when: "Mar 2021 – Feb 2023"
     what: "Graduate Researcher"
     where: "Department of Statistics, Inha University (Advisor: Prof. Bo-yong Park)"
     detail: >-
-      Characterized whole-brain functional gradient alterations in episodic
-      migraine using diffusion map embedding and predicted clinical outcomes
-      using LASSO with nested cross-validation; published a first-author paper
-      in <em>Human Brain Mapping</em> (2023). Teaching assistant for nine
-      courses (Spring 2021 – Fall 2022), including Statistical Analysis
-      Methods, Data Mining, Data Science Programming, and Data Structure.
+      Characterized functional gradient alterations in episodic migraine (first-author paper in
+      <em>Human Brain Mapping</em>); teaching assistant for nine courses.
 
 education:
   - when: "Mar 2021 – Feb 2023"

@@ -15,16 +15,14 @@
 groups:
   - id: health
     title: healthcare big data & statistics
-  - id: imaging
-    title: generative AI & medical imaging
   - id: llm
     title: LLMs & generative AI — K-pop virtual idol app
     note: >-
       Part of the work involves confidential material, so prompts, generated
       images and character details are not published; these entries focus on
       experiment design and methodology.
-  - id: consulting
-    title: statistical consulting
+  - id: neuroscience
+    title: neuroscience
 
 items:
   # ── healthcare big data & statistics ────────────────────────────────────
@@ -65,36 +63,6 @@ items:
         url: https://www.nature.com/articles/s41408-025-01395-6
       - label: code
         url: https://github.com/chaeniverse/mm-precursor-survival
-    selected: true
-
-  # ── generative AI & medical imaging ─────────────────────────────────────
-  - slug: neonatal-brain-diffusion
-    group: imaging
-    title: "Cross-Modality Neonatal Brain Image Conversion Using a Latent Diffusion Model"
-    authors: "<span class='me'>C.H. Lee</span>, K. Lee, B. Park"
-    venue: "IEEE International Conference on Artificial Intelligence for Medicine, Health and Care <strong>(AIxMHC)</strong>, 2025."
-    note: "oral presentation, co-corresponding author"
-    badge: "AIxMHC 2025 · Oral"
-    image: featured.jpg
-    pdf: paper.pdf
-    links:
-      - label: paper
-        url: https://ieeexplore.ieee.org/document/11326830
-    selected: true
-
-  - slug: migraine-functional-gradients
-    group: imaging
-    title: "Whole-Brain Functional Gradients Reveal Cortical and Subcortical Alterations in Patients with Episodic Migraine"
-    authors: "<span class='me'>C.H. Lee</span>, H. Park, M.J. Lee, B. Park"
-    venue: "<em>Human Brain Mapping</em>, Apr. 2023 (IF 4.7, first author)."
-    badge: "HBM 2023"
-    image: featured.jpg
-    pdf: paper.pdf
-    links:
-      - label: paper
-        url: https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.26204
-      - label: code
-        url: https://github.com/chaeniverse/migraine_project
     selected: true
 
   # ── LLMs & generative AI — K-pop virtual idol app ──────────────────────
@@ -156,11 +124,18 @@ items:
       - label: code
         url: https://github.com/chaeniverse/LLM-bench
 
-  # ── statistical consulting ──────────────────────────────────────────────
-  - slug: sem-customer-satisfaction
-    group: consulting
-    title: "Customer Satisfaction Index Modeling with SEM (Amos)"
-    venue: "Medical Statistics Support Center, Inha University Hospital, 2023 · statistical analyst."
-    badge: "SEM · Consulting"
-    icon: fa-chart-line
-    links: []
+  # ── neuroscience ────────────────────────────────────────────────────────
+  - slug: migraine-functional-gradients
+    group: neuroscience
+    title: "Whole-Brain Functional Gradients Reveal Cortical and Subcortical Alterations in Patients with Episodic Migraine"
+    authors: "<span class='me'>C.H. Lee</span>, H. Park, M.J. Lee, B. Park"
+    venue: "<em>Human Brain Mapping</em>, Apr. 2023 (IF 4.7, first author)."
+    badge: "HBM 2023"
+    image: featured.jpg
+    pdf: paper.pdf
+    links:
+      - label: paper
+        url: https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.26204
+      - label: code
+        url: https://github.com/chaeniverse/migraine_project
+    selected: true
