@@ -29,9 +29,8 @@ items:
   - slug: mm-opioid-longterm
     group: health
     title: "Patterns and Predictors of Long-term Opioid Use in Patients with Newly Diagnosed Multiple Myeloma: A Nationwide Real-world Study"
-    authors: "Jung Yeon Lee<sup>*</sup>, <span class='me'>Chaehyeon Lee</span><sup>*</sup>, Seungpil Jung, Seonggyu Byeon, Seung-Hwan Shin, Young-Woo Jeon, Seung-Ah Yahng, Suein Choi<sup>#</sup>, Sung-Soo Park<sup>#</sup>, Chang-Ki Min, Catholic Research Network for Multiple Myeloma (CAREMM-2311 study)"
+    authors: "J.Y. Lee, <span class='me'>C.H. Lee</span>, S. Jung, et al."
     venue: "Manuscript in preparation (co-first author)."
-    note: "* co-first authors, # co-corresponding authors"
     badge: "In preparation"
     icon: fa-pills
     links: []
