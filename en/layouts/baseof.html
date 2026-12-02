@@ -13,7 +13,9 @@
     <meta property="og:url" content="{{ .Permalink }}">
     <link rel="canonical" href="{{ .Permalink }}">
     <link rel="alternate" hreflang="en" href="{{ .Permalink }}">
+    {{- if site.Params.showKor }}
     <link rel="alternate" hreflang="ko" href="{{ site.Params.korPath | absURL }}">
+    {{- end }}
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

@@ -5,7 +5,7 @@
       "kind" "page"
       "path" .slug
       "title" .title
-      "params" (dict "redirect" (printf "%sblog/%s/" site.Params.korPath .slug))
+      "params" (dict "redirect" (cond site.Params.showKor (printf "%sblog/%s/" site.Params.korPath .slug) "/"))
       "build" (dict "list" "never" "render" "always")
       "sitemap" (dict "disable" true)
     ) }}

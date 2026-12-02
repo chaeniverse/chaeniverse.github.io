@@ -333,6 +333,8 @@ img { max-width: 100%; }
 
 .entry-list > li:last-child { border-bottom: 0; }
 
+.entry-list--single > li { grid-template-columns: 1fr; gap: 0.35rem; }
+
 .entry-list .entry__when {
   color: var(--text-muted);
   font-size: 0.9rem;

@@ -43,7 +43,12 @@
 </ul>
 
 <h2>research interests</h2>
-<ul class="tag-row">
-  {{- range $cv.interests }}<li>{{ . }}</li>{{ end }}
+<ul class="entry-list entry-list--single">
+  {{- range $cv.interests }}
+  <li>
+    <p class="entry__what"><strong>{{ .name }}</strong></p>
+    <ul class="tag-row">{{ range .topics }}<li>{{ . }}</li>{{ end }}</ul>
+  </li>
+  {{- end }}
 </ul>
 {{ end }}

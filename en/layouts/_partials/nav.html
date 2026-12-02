@@ -6,7 +6,9 @@
       {{- range site.Menus.main }}
       <a href="{{ .URL }}"{{ if or ($current.IsMenuCurrent "main" .) (and .Page (eq .Page $current)) }} class="is-active"{{ end }}>{{ .Name }}</a>
       {{- end }}
+      {{- if site.Params.showKor }}
       <a class="site-nav__lang" href="{{ site.Params.korPath | relURL }}" lang="ko" title="한국어 버전">KOR</a>
+      {{- end }}
       <button class="theme-toggle" type="button" aria-label="Toggle theme"><i class="fa-solid fa-moon"></i></button>
     </div>
   </div>

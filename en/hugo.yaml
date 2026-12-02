@@ -16,14 +16,16 @@ enableRobotsTXT: false
 publishDir: ../public
 
 params:
-  description: 'Data Scientist working on healthcare big data, causal inference, survival analysis, and the evaluation of generative AI.'
-  subtitle: 'Data Scientist, Big Data Team, PIPET, The Catholic University of Korea'
+  description: 'Researcher in data science working on statistical evaluation of generative AI, uncertainty quantification, causal inference, and clinical prediction models.'
+  subtitle: 'Researcher, Division of Data Science, The Catholic University of Korea'
   # Path under static/ to a profile photo (e.g. assets/img/avatar.jpg).
   # Leave empty to show an initials monogram instead.
   avatar: ''
   # Prefix of the Korean site; old /projects/<slug>/ and /blog/<slug>/
   # URLs redirect here.
   korPath: '/kor/'
+  # false → the Korean site is not published and nothing links to it.
+  showKor: false
   author:
     name: 'Chaehyeon Lee'
     email: 'chaehyun3253@catholic.ac.kr'
