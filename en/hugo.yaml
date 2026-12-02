@@ -20,7 +20,7 @@ params:
   subtitle: 'Researcher, Division of Data Science, The Catholic University of Korea'
   # Path under static/ to a profile photo (e.g. assets/img/avatar.jpg).
   # Leave empty to show an initials monogram instead.
-  avatar: ''
+  avatar: 'assets/img/avatar.jpg'
   # Prefix of the Korean site; old /projects/<slug>/ and /blog/<slug>/
   # URLs redirect here.
   korPath: '/kor/'
