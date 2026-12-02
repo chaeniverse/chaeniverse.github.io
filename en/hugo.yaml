@@ -16,8 +16,8 @@ enableRobotsTXT: false
 publishDir: ../public
 
 params:
-  description: 'Researcher in data science working on statistical evaluation of generative AI, uncertainty quantification, causal inference, and clinical prediction models.'
-  subtitle: 'Researcher, Division of Data Science, The Catholic University of Korea'
+  description: 'Data Scientist working on statistical evaluation of generative AI, uncertainty quantification, causal inference, and clinical prediction models.'
+  subtitle: 'Data Scientist, Division of Data Science, The Catholic University of Korea'
   # Path under static/ to a profile photo (e.g. assets/img/avatar.jpg).
   # Leave empty to show an initials monogram instead.
   avatar: 'assets/img/avatar.jpg'

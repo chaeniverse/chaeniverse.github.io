@@ -66,21 +66,9 @@ items:
     selected: true
 
   # ── LLMs & generative AI — K-pop virtual idol app ──────────────────────
-  - slug: kpop-virtual-idol-mbti
-    group: llm
-    title: "MBTI Persona Priming for Chatbot Persona Consistency"
-    venue: "K-pop virtual idol app, 2026 · analysis & design."
-    badge: "LLM · Persona"
-    icon: fa-masks-theater
-    links:
-      - label: reference paper
-        url: https://arxiv.org/pdf/2509.04343
-      - label: reference code
-        url: https://github.com/spcl/MBTI-in-Thoughts
-
   - slug: kpop-virtual-idol-casting-image
     group: llm
-    title: "Casting Image Generation"
+    title: "Casting Image Generation & Content Image Generation"
     venue: "K-pop virtual idol app, 2026 · analysis & experiments."
     badge: "Image generation"
     icon: fa-user
@@ -99,16 +87,6 @@ items:
         url: https://arxiv.org/abs/2403.17804
       - label: code
         url: https://github.com/chaeniverse/opt2i-dsg
-
-  - slug: kpop-virtual-idol-content-generation
-    group: llm
-    title: "Content Image Generation"
-    venue: "K-pop virtual idol app, 2026 · analysis & experiments."
-    badge: "Image generation"
-    icon: fa-images
-    links:
-      - label: code
-        url: https://github.com/chaeniverse/kpop-image-experiments
 
   - slug: kpop-virtual-idol-llm-benchmark
     group: llm
